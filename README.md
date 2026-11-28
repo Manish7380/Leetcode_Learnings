@@ -353,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0844-backspace-string-compare) |
@@ -451,4 +452,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
