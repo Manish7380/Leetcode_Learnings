@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0682-baseball-game) |
@@ -460,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 | [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
 ## Queue
