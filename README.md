@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0605-can-place-flowers) |
+| [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
 | [0645-set-mismatch](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0645-set-mismatch) |
 | [0661-image-smoother](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0661-image-smoother) |
 | [0682-baseball-game](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0682-baseball-game) |
@@ -450,14 +451,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0328-odd-even-linked-list) |
+| [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
+| [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
+| [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
