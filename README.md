@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Manish7380/Leetcode_Learnings/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/Manish7380/Leetcode_Learnings/tree/master/1544-make-the-string-great) |
 | [2000-reverse-prefix-of-word](https://github.com/Manish7380/Leetcode_Learnings/tree/master/2000-reverse-prefix-of-word) |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0901-online-stock-span) |
 ## Linked List
 |  |
 | ------- |
@@ -468,9 +470,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 | [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
+| [0901-online-stock-span](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
 | [0622-design-circular-queue](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0622-design-circular-queue) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
