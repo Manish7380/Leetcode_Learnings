@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0402-remove-k-digits) |
 | [0541-reverse-string-ii](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0657-robot-return-to-origin) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0680-valid-palindrome-ii) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0225-implement-stack-using-queues) |
+| [0402-remove-k-digits](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0739-daily-temperatures) |
@@ -438,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0739-daily-temperatures) |
 ## Linked List
