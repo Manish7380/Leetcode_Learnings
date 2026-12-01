@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0645-set-mismatch) |
+| [0859-buddy-strings](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0859-buddy-strings) |
 | [1122-relative-sort-array](https://github.com/Manish7380/Leetcode_Learnings/tree/master/1122-relative-sort-array) |
 ## Interactive
 |  |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0844-backspace-string-compare) |
+| [0859-buddy-strings](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0859-buddy-strings) |
 | [0925-long-pressed-name](https://github.com/Manish7380/Leetcode_Learnings/tree/master/0925-long-pressed-name) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Manish7380/Leetcode_Learnings/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Manish7380/Leetcode_Learnings/tree/master/1108-defanging-an-ip-address) |
